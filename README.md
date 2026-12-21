@@ -10,7 +10,7 @@
 | `PARTITIONS` | 8 |
 | `SNAPSHOT_KEEP` | 2 |
 | `RESOLVE_SPECS_FIRST` | `items_in_pack` |
-| Язык ядра | Go |
+| Язык ядра | C++ |
 
 ## Этап 1 — проектирование
 
